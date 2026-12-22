@@ -1,5 +1,5 @@
 ---
-name: status
+name: "status"
 description: Show whether Claude opens automatically in new terminals
 disable-model-invocation: true
 ---

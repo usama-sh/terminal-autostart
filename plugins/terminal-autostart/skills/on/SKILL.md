@@ -1,5 +1,5 @@
 ---
-name: on
+name: "on"
 description: Open Claude automatically in every new terminal
 disable-model-invocation: true
 ---

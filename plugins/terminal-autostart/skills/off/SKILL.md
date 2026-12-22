@@ -1,5 +1,5 @@
 ---
-name: off
+name: "off"
 description: Stop opening Claude automatically in new terminals
 disable-model-invocation: true
 ---
