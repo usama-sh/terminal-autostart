@@ -1,6 +1,6 @@
 {
   "name": "terminal-autostart",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Open Claude Code, Codex, Gemini CLI or any other terminal tool automatically in every new terminal",
   "bin": { "terminal-autostart": "plugins/terminal-autostart/scripts/autostart.sh" },
   "files": ["plugins/terminal-autostart/scripts/autostart.sh"],
