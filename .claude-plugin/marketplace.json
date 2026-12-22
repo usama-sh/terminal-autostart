@@ -1,0 +1,12 @@
+{
+  "name": "terminal-autostart",
+  "owner": { "name": "Usama" },
+  "description": "Open Claude Code automatically in every new terminal",
+  "plugins": [
+    {
+      "name": "terminal-autostart",
+      "source": "./plugins/terminal-autostart",
+      "description": "Open Claude Code automatically in every new terminal. Turn it on or off with one command."
+    }
+  ]
+}
