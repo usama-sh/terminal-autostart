@@ -23,7 +23,7 @@ Then turn it on (restart Claude first if the command is missing):
 - `/terminal-autostart:off`: go back to a normal shell
 - `/terminal-autostart:status`: show the current state
 
-Exit Claude to get a normal shell in the same tab. Set `NO_CLAUDE=1` to skip it.
+Exit Claude to get a normal shell in the same tab. Set `NO_AUTOSTART=1` to skip it.
 
 ## What it changes
 
