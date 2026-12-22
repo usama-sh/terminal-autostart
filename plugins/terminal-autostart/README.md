@@ -8,7 +8,7 @@ Opens Claude Code automatically in every new terminal. Exit Claude and you are b
 - `/terminal-autostart:off`: go back to a normal shell
 - `/terminal-autostart:status`: show the current state
 
-Nothing changes until you run `/terminal-autostart:on`. Claude asks for your permission before it runs the script, unless your own settings already allow it.
+Nothing changes until you run `/terminal-autostart:on`. Claude then makes the change itself, and asks for your permission first unless your own settings already allow it.
 
 ## What it changes on your computer
 
@@ -17,7 +17,7 @@ Nothing changes until you run `/terminal-autostart:on`. Claude asks for your per
 - If you use a custom Claude config folder (`CLAUDE_CONFIG_DIR`), the block includes that folder's path so new terminals use the same one.
 - `off` removes the block and leaves the rest of the file as it was. The backup copy stays.
 
-It changes no other files and no Claude settings. It makes no network requests, collects no data, and installs no packages. All of the logic is in one readable script, `scripts/autostart.sh`.
+It changes no other files and no Claude settings. It makes no network requests, collects no data, and installs no packages. The plugin contains no scripts or programs, only written instructions for Claude in `skills/`, including the exact block it adds.
 
 ## When it does not start Claude
 
